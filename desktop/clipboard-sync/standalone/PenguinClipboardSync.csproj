@@ -1,0 +1,57 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.19041.0</SupportedOSPlatformVersion>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>PenguinClipboardSync</AssemblyName>
+    <RootNamespace>Penguin.ClipboardSync</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>PenguinClipboardSync.ico</ApplicationIcon>
+    <PublishTrimmed>false</PublishTrimmed>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <DebugType>none</DebugType>
+    <Version>0.78</Version>
+    <FileVersion>$(Version)</FileVersion>
+    <AssemblyVersion>$(Version).0.0</AssemblyVersion>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <Product>Seesea</Product>
+    <Title>Seesea</Title>
+    <AssemblyTitle>Seesea</AssemblyTitle>
+    <Description>Seesea · LocalSend cross-device clipboard and file transfer</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="../src/DesktopView.cs" Link="DesktopView.cs" />
+    <EmbeddedResource Include="SeeseaStanding.png" LogicalName="SeeseaStanding.png" />
+    <Compile Include="SelfCheck.cs" />
+    <Compile Include="SenderSelfCheck.cs" />
+    <Compile Include="ExplorerTarget.cs" />
+    <Compile Include="PenguinArt.cs" />
+    <Compile Include="DesktopSettings.cs" />
+    <Compile Include="TraySupport.cs" />
+    <Compile Include="DesktopTransferNotifications.cs" />
+    <Compile Include="HotspotPhoneStore.cs" />
+    <Compile Include="HotspotAutoCadence.cs" />
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="8.0.0" />
+    <Compile Include="LocalSendRuntime.cs" />
+    <Compile Include="../src/LocalSend.cs" Link="LocalSend.cs" />
+    <Compile Include="../src/TransferResults.cs" Link="TransferResults.cs" />
+    <Compile Include="../src/ClientForm.cs" Link="ClientForm.cs" />
+    <EmbeddedResource Include="adelie-penguin.png" LogicalName="AdeliePenguin.png" />
+    <EmbeddedResource Include="../../../LICENSE" LogicalName="Licenses.LGPL.txt" />
+    <EmbeddedResource Include="licenses/*.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="localsend-tickets.tsv" LogicalName="localsend-tickets.tsv" />
+  </ItemGroup>
+</Project>
